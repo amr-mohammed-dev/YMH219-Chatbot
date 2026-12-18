@@ -71,7 +71,6 @@
             lblDurum.Size = new Size(44, 20);
             lblDurum.TabIndex = 3;
             lblDurum.Text = "Hazır";
-            lblDurum.Click += label1_Click;
             // 
             // btnTemizle
             // 
@@ -95,6 +94,7 @@
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Sohbet Botu";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
