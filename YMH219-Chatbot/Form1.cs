@@ -6,5 +6,10 @@ namespace YMH219_Chatbot
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
